@@ -61,7 +61,7 @@
     <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
 
     
-    <link rel="stylesheet" type="text/css" href="/style/main.71f803ad45ec1c1c69bc1ea68a1768b9e64a57fa2891bce6c4fb1fb1ad2ea810.css" />
+    <link rel="stylesheet" type="text/css" href="/style/main.f07f228e08a04a97ac1bbb3d014383cad3935b732a17ffaca4b18889825f216d.css" />
 
     
 
@@ -73,7 +73,7 @@
       
       
     
-    <meta name="generator" content="Hugo 0.154.5">
+    <meta name="generator" content="Hugo 0.172.3">
 
     <link rel="canonical" href="https://www.pabloborowicz.com/why-you-should-be-commenting-your-code/" />
 
@@ -246,13 +246,13 @@
 <p>This is helpful for developers working with your component, but I also find it extremely useful to remove cognitive friction when performing code review: having understood the author&rsquo;s intent, the reviewer can focus on analyzing the implementation, instead of wasting time trying to figure out what the author was going for.</p>
 <p>In general, a good description should be limited to stating the class&rsquo;s purpose or &ldquo;responsibility&rdquo;. Keep it short: one or two lines should be more than enough. If you want to provide usage instructions, you can do it below the description, but never <em>instead</em> of it. A well-designed component should be usable in black-box mode, without ever requiring any knowledge about how it works internally. A good description should never dwell into the details of its implementation. You can always add that information inside the class&rsquo; body, if needed.</p>
 <p>Take this example:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Division</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Division</span>
 </span></span><span style="display:flex;"><span>{
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">/* ... */</span>
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><p>What is the purpose of this class? Does it describe a division within a company or army? Perhaps a group of teams in a soccer league? Or is a separator between two components on an interface? We can&rsquo;t know without looking at the class&rsquo; code.</p>
 <p>A good description makes it outright clear:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#e6db74">/**
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#e6db74">/**
 </span></span></span><span style="display:flex;"><span><span style="color:#e6db74"> * Computes the division between two decimal numbers.
 </span></span></span><span style="display:flex;"><span><span style="color:#e6db74"> */</span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Division</span>
@@ -263,7 +263,7 @@
 <h3 id="its-useful-for-you-too">It&rsquo;s useful for you, too</h3>
 <p>Good descriptions not only help others, they can also help <em>you</em>. Writing a description before you start implementing a class is a wonderful <a href="https://en.wikipedia.org/wiki/Rubber_duck_debugging">rubber duck</a> design exercise. The simple task of putting the class&rsquo; responsibility into words helps clarify its responsibility, and even find better class names.</p>
 <p>Here is an example of how adding description headers can help you shape your code for the better. Let&rsquo;s say I have a form with user profile information whose data I need to manage. For that, I created this class:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#e6db74">/**
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#e6db74">/**
 </span></span></span><span style="display:flex;"><span><span style="color:#e6db74"> * Manages users&#39; data
 </span></span></span><span style="display:flex;"><span><span style="color:#e6db74"> */</span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">UserDataManager</span>
@@ -273,7 +273,7 @@
 </span></span></code></pre></div><p>A &ldquo;UserDataManager&rdquo;. It manages users&rsquo; data all right&hellip; but the class name and description don&rsquo;t feel quite right. A class with a single, well-understood responsibility should be easily described in one single phrase. In this case I managed to pull up a simple phrase, but it feels a little vague. This is usually a telling sign that the class&rsquo; responsibility is not clear enough to me.</p>
 <p>One of the techniques I use to help me write good descriptions is keep an eye out for meaningless keywords and expressions like &ldquo;manage&rdquo;, &ldquo;handle&rdquo;, or &ldquo;data&rdquo;, because they are generic terms that usually hide important details. And as we all know, the devil hides in the details. <em>&ldquo;Manages users&rsquo; data&rdquo;</em> can mean a lot of things. Does it validate the data? What data? Or does it save it? Maybe retrieve it? From where? A good description is informative, precise, and unequivocal: <strong>&ldquo;Validates, saves and retrieves user profile information from database&rdquo;</strong> seems a much better choice.</p>
 <p>Okay, now we&rsquo;re getting somewhere, but we&rsquo;re not quite done. Whenever a description is too long, or if it contains the word &ldquo;and&rdquo;, it usually means that the class has <a href="https://en.wikipedia.org/wiki/Single-responsibility_principle">too many responsibilities</a> and needs to be redesigned. According to that description, the class clearly does too many things. If I cut the validation part out into an independent <code>Validator</code>, we end up with a more clearly-trimmed scope: <strong>&ldquo;Saves and retrieves user profile information from database&rdquo;</strong>. This description still contains the word &ldquo;and&rdquo;, but it automatically makes me think of a common pattern: <em>repository</em>. So I can now rename the class and describe it accordingly:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#e6db74">/**
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#e6db74">/**
 </span></span></span><span style="display:flex;"><span><span style="color:#e6db74"> * Contains profile information for all users
 </span></span></span><span style="display:flex;"><span><span style="color:#e6db74"> */</span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">UserProfileRepository</span>
@@ -286,14 +286,14 @@
 <p>Many people in the PHP world seem to believe that the main utility of Phpdoc headers was to enable type hints for parameters and return values, back in the day when these weren&rsquo;t supported by the language itself. Now that PHP supports type hints everywhere, they argue, they are useless and should be removed. This is far from true.</p>
 <p>The primary purpose of Docblocks is not type hinting, but providing a <em>description</em>. Similarly to class descriptions, well-described class members help developers understand how the component works and how to use it properly. A well-designed component shouldn&rsquo;t require developers to reverse-engineer its source code to understand how it works. For developers using an IDE, good documentation allows them to get the information they need to understand components without having to inspect their code.</p>
 <p>Let&rsquo;s see an example. Take this simple public method:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">function</span> <span style="color:#a6e22e">addStrings</span>(
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">function</span> <span style="color:#a6e22e">addStrings</span>(
 </span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">string</span> $number1,
 </span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">string</span> $number2,
 </span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">bool</span> $fractional <span style="color:#f92672">=</span> <span style="color:#66d9ef">false</span>
 </span></span><span style="display:flex;"><span>)<span style="color:#f92672">:</span> <span style="color:#a6e22e">string</span>
 </span></span></code></pre></div><p>Just by reading its signature, you can have a general idea of what it does&hellip; or <em>can</em> you? It adds two strings, for sure. But what does that mean, precisely? Does it concatenate or perform an addition? And what is that <code>$fractional</code> flag for? Without any comments, you&rsquo;d <em>need</em> to read the source code to answer those questions, and understand how to use this method. <em>&ldquo;Read the f-ing code&rdquo;</em> is never the answer.</p>
 <p>Now, by adding a little text, this becomes a lot clearer:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#e6db74">/**
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#e6db74">/**
 </span></span></span><span style="display:flex;"><span><span style="color:#e6db74">  * Performs addition of two decimal numbers.
 </span></span></span><span style="display:flex;"><span><span style="color:#e6db74">  *
 </span></span></span><span style="display:flex;"><span><span style="color:#e6db74">  * @param string $number1 Base number as a string
@@ -319,7 +319,7 @@
 <p>Like with class descriptions, it is best to avoid describing the details of the implementation in header blocks, unless they are important to understand how to use the component. Method headers are intended to help understand <em>meaning</em> and <em>usage</em>, not implementation. These details can be described within the method&rsquo;s body as a guide for developers trying to understand or debug the code.</p>
 <p>The example above focuses on methods, but I encourage you to document your classes&rsquo; constants and attributes as well, to explain what kind of content they hold and, above all, <em>why</em>.</p>
 <p>Here is an example of a private attribute whose name is &ldquo;self-documenting&rdquo; in terms of what it contains, but that requires a comment to understand why it is needed:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#e6db74">/**
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#e6db74">/**
 </span></span></span><span style="display:flex;"><span><span style="color:#e6db74"> * Maximum safe string size in order to be confident that we won&#39;t
 </span></span></span><span style="display:flex;"><span><span style="color:#e6db74"> * overflow the max int size when performing math operations.
 </span></span></span><span style="display:flex;"><span><span style="color:#e6db74"> * @var int
@@ -329,11 +329,11 @@
 <p>Inline comments are most commonly used outside Docblocks to explain the meaning of a line or a group of lines.</p>
 <p>The golden rule for writing good inline comments is to use your common sense. You don&rsquo;t need to explain every single line of code. Instead, add comments to explain what is not self-evident and remains hiding beneath the instruction.</p>
 <p>Explain <em>&ldquo;what&rdquo;</em> the instruction does only when the instruction itself is difficult to understand.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#75715e">// pad the partial result with as many zeros as performed steps
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#75715e">// pad the partial result with as many zeros as performed steps
 </span></span></span><span style="display:flex;"><span>$padding <span style="color:#f92672">=</span> <span style="color:#a6e22e">str_pad</span>(<span style="color:#e6db74">&#39;&#39;</span>, $stepNumber, <span style="color:#e6db74">&#39;0&#39;</span>);
 </span></span><span style="display:flex;"><span>$partialResult <span style="color:#f92672">=</span> $padding <span style="color:#f92672">.</span> $partialResult;
 </span></span></code></pre></div><p>In most cases, however, good comments explain <em>&ldquo;why&rdquo;</em> that piece of code exists, making the author&rsquo;s intent explicit when it wouldn&rsquo;t be immediately evident otherwise:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#66d9ef">if</span> ($topNumberLength <span style="color:#f92672">&lt;</span> $bottomNumberLength) {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#66d9ef">if</span> ($topNumberLength <span style="color:#f92672">&lt;</span> $bottomNumberLength) {
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">// multiplication is commutative, and this algorithm
 </span></span></span><span style="display:flex;"><span>    <span style="color:#75715e">// performs better if the bottom number is shorter.
 </span></span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> $this<span style="color:#f92672">-&gt;</span><span style="color:#a6e22e">multiplyStrings</span>($bottomNumber, $topNumber);
@@ -344,7 +344,7 @@
 <p>A test case is a set of instructions that provide the information of <em>how</em> a test is to be performed. It performs a series of assertions that a developer most likely is able to read and understand. However, when a test fails, how can you know if the bug lies in the tested component, or if it&rsquo;s the test that is faulty?</p>
 <p>Without a good test description, developers need to reverse-engineer the test to figure out the reasoning behind it – once again, a tedious, error-prone task. A good test description, however, should provide enough information about <em>intent</em> to help developers understand what the test&rsquo;s author was attempting to verify in the first place.</p>
 <p>I personally like the Gherkin syntax to explain test cases. Here is an example of that in a Docblock header from a PhpUnit test case:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#e6db74">/**
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#e6db74">/**
 </span></span></span><span style="display:flex;"><span><span style="color:#e6db74"> * Given a decimal number
 </span></span></span><span style="display:flex;"><span><span style="color:#e6db74"> * When rounding it to a target precision using the ceiling algorithm
 </span></span></span><span style="display:flex;"><span><span style="color:#e6db74"> * Then the resulting number should have at most &lt;precision&gt; number of decimals
@@ -360,7 +360,7 @@
 </span></span><span style="display:flex;"><span>)<span style="color:#f92672">:</span> <span style="color:#a6e22e">void</span>
 </span></span></code></pre></div><p>While we are at it, even though it&rsquo;s not strictly about comments, I strongly suggest adding dedicated error messages to your assertions. This has a double purpose: it provides developers with an explanation of the underlying meaning of the assertion, and a more meaningful error message if the assertion fails.</p>
 <p>Here is an example:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">function</span> <span style="color:#a6e22e">testItDividesNumbers</span>(
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-php" data-lang="php"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> <span style="color:#66d9ef">function</span> <span style="color:#a6e22e">testItDividesNumbers</span>(
 </span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">string</span> $number1,
 </span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">string</span> $number2,
 </span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">string</span> $expectedResult

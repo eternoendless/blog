@@ -1,41 +1,47 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Best Practices on Pablo Borowicz</title>
-    <link>https://www.pabloborowicz.com/tags/best-practices/</link>
-    <description>Recent content in Best Practices on Pablo Borowicz</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <copyright>&amp;copy; since 2018 — All rights reserved</copyright>
-    <lastBuildDate>Fri, 21 Aug 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://www.pabloborowicz.com/tags/best-practices/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>&#34;Human Error&#34; Isn&#39;t a Root Cause</title>
-      <link>https://www.pabloborowicz.com/human-error-isnt-a-root-cause/</link>
-      <pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.pabloborowicz.com/human-error-isnt-a-root-cause/</guid>
-      <description>Good systems don&amp;rsquo;t rely on people not making mistakes.</description>
-    </item>
-    <item>
-      <title>AI Writes the Code — But Do You Understand It?</title>
-      <link>https://www.pabloborowicz.com/ai-writes-the-code-but-do-you-understand-it/</link>
-      <pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.pabloborowicz.com/ai-writes-the-code-but-do-you-understand-it/</guid>
-      <description>Code can be generated; staying in charge is still a human job.</description>
-    </item>
-    <item>
-      <title>There Are No Bugs, Just Undocumented Features</title>
-      <link>https://www.pabloborowicz.com/there-are-no-bugs-just-undocumented-features/</link>
-      <pubDate>Wed, 29 Oct 2025 00:00:00 +0000</pubDate>
-      <guid>https://www.pabloborowicz.com/there-are-no-bugs-just-undocumented-features/</guid>
-      <description>Write your rules down before your product forgets how it&amp;rsquo;s supposed to work.</description>
-    </item>
-    <item>
-      <title>Why You Should Be Commenting Your Code</title>
-      <link>https://www.pabloborowicz.com/why-you-should-be-commenting-your-code/</link>
-      <pubDate>Fri, 22 Apr 2022 00:00:00 +0000</pubDate>
-      <guid>https://www.pabloborowicz.com/why-you-should-be-commenting-your-code/</guid>
-      <description>Many developers shun inline comments because they don&amp;rsquo;t understand when and where they are useful. They are missing out on incredible value.</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Best Practices on Pablo Borowicz</title>
+		<link>https://www.pabloborowicz.com/tags/best-practices/</link>
+		<description>Recent content in Best Practices on Pablo Borowicz</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>&amp;copy; since 2018 — All rights reserved</copyright>
+		
+		
+			<lastBuildDate>Fri, 21 Aug 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.pabloborowicz.com/tags/best-practices/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>&#34;Human Error&#34; Isn&#39;t a Root Cause</title>
+				<link>https://www.pabloborowicz.com/human-error-isnt-a-root-cause/</link>
+				<pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.pabloborowicz.com/human-error-isnt-a-root-cause/</guid>
+				<description>Good systems don&amp;rsquo;t rely on people not making mistakes.</description>
+			</item>
+			<item>
+				<title>AI Writes the Code — But Do You Understand It?</title>
+				<link>https://www.pabloborowicz.com/ai-writes-the-code-but-do-you-understand-it/</link>
+				<pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.pabloborowicz.com/ai-writes-the-code-but-do-you-understand-it/</guid>
+				<description>Code can be generated; staying in charge is still a human job.</description>
+			</item>
+			<item>
+				<title>There Are No Bugs, Just Undocumented Features</title>
+				<link>https://www.pabloborowicz.com/there-are-no-bugs-just-undocumented-features/</link>
+				<pubDate>Wed, 29 Oct 2025 00:00:00 +0000</pubDate>
+				<guid>https://www.pabloborowicz.com/there-are-no-bugs-just-undocumented-features/</guid>
+				<description>Write your rules down before your product forgets how it&amp;rsquo;s supposed to work.</description>
+			</item>
+			<item>
+				<title>Why You Should Be Commenting Your Code</title>
+				<link>https://www.pabloborowicz.com/why-you-should-be-commenting-your-code/</link>
+				<pubDate>Fri, 22 Apr 2022 00:00:00 +0000</pubDate>
+				<guid>https://www.pabloborowicz.com/why-you-should-be-commenting-your-code/</guid>
+				<description>Many developers shun inline comments because they don&amp;rsquo;t understand when and where they are useful. They are missing out on incredible value.</description>
+			</item>
+	</channel>
 </rss>

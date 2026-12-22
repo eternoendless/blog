@@ -1,48 +1,54 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Leadership on Pablo Borowicz</title>
-    <link>https://www.pabloborowicz.com/tags/leadership/</link>
-    <description>Recent content in Leadership on Pablo Borowicz</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <copyright>&amp;copy; since 2018 — All rights reserved</copyright>
-    <lastBuildDate>Sat, 06 Jun 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://www.pabloborowicz.com/tags/leadership/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Not Every Decision Is a One-Way Door</title>
-      <link>https://www.pabloborowicz.com/not-every-decision-is-a-one-way-door/</link>
-      <pubDate>Sat, 06 Jun 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.pabloborowicz.com/not-every-decision-is-a-one-way-door/</guid>
-      <description>The cost of hesitation is often higher than the cost of being wrong.</description>
-    </item>
-    <item>
-      <title>It’s Not Your Job to Solve the Problem</title>
-      <link>https://www.pabloborowicz.com/its-not-your-job-to-solve-the-problem/</link>
-      <pubDate>Thu, 26 Feb 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.pabloborowicz.com/its-not-your-job-to-solve-the-problem/</guid>
-      <description>Being a leader doesn&amp;rsquo;t mean every solution has to come from you.</description>
-    </item>
-    <item>
-      <title>Estimates Are Never Accurate, and That&#39;s Fine</title>
-      <link>https://www.pabloborowicz.com/estimates-are-never-accurate-and-thats-fine/</link>
-      <pubDate>Wed, 04 Feb 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.pabloborowicz.com/estimates-are-never-accurate-and-thats-fine/</guid>
-      <description>Estimates don&amp;rsquo;t need to be precise to be useful.</description>
-    </item>
-    <item>
-      <title>Embrace Mistakes — They&#39;re Feedback</title>
-      <link>https://www.pabloborowicz.com/embrace-mistakes-theyre-feedback/</link>
-      <pubDate>Thu, 04 Dec 2025 00:00:00 +0000</pubDate>
-      <guid>https://www.pabloborowicz.com/embrace-mistakes-theyre-feedback/</guid>
-      <description>A culture that punishes mistakes is one that never learns.</description>
-    </item>
-    <item>
-      <title>Trust Your Team by Default</title>
-      <link>https://www.pabloborowicz.com/trust-your-team-by-default/</link>
-      <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
-      <guid>https://www.pabloborowicz.com/trust-your-team-by-default/</guid>
-      <description>Trust is the foundation of high-performing teams. If you can&amp;rsquo;t trust them, no amount of control will ever be enough.</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Leadership on Pablo Borowicz</title>
+		<link>https://www.pabloborowicz.com/tags/leadership/</link>
+		<description>Recent content in Leadership on Pablo Borowicz</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>&amp;copy; since 2018 — All rights reserved</copyright>
+		
+		
+			<lastBuildDate>Sat, 06 Jun 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.pabloborowicz.com/tags/leadership/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Not Every Decision Is a One-Way Door</title>
+				<link>https://www.pabloborowicz.com/not-every-decision-is-a-one-way-door/</link>
+				<pubDate>Sat, 06 Jun 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.pabloborowicz.com/not-every-decision-is-a-one-way-door/</guid>
+				<description>The cost of hesitation is often higher than the cost of being wrong.</description>
+			</item>
+			<item>
+				<title>It’s Not Your Job to Solve the Problem</title>
+				<link>https://www.pabloborowicz.com/its-not-your-job-to-solve-the-problem/</link>
+				<pubDate>Thu, 26 Feb 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.pabloborowicz.com/its-not-your-job-to-solve-the-problem/</guid>
+				<description>Being a leader doesn&amp;rsquo;t mean every solution has to come from you.</description>
+			</item>
+			<item>
+				<title>Estimates Are Never Accurate, and That&#39;s Fine</title>
+				<link>https://www.pabloborowicz.com/estimates-are-never-accurate-and-thats-fine/</link>
+				<pubDate>Wed, 04 Feb 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.pabloborowicz.com/estimates-are-never-accurate-and-thats-fine/</guid>
+				<description>Estimates don&amp;rsquo;t need to be precise to be useful.</description>
+			</item>
+			<item>
+				<title>Embrace Mistakes — They&#39;re Feedback</title>
+				<link>https://www.pabloborowicz.com/embrace-mistakes-theyre-feedback/</link>
+				<pubDate>Thu, 04 Dec 2025 00:00:00 +0000</pubDate>
+				<guid>https://www.pabloborowicz.com/embrace-mistakes-theyre-feedback/</guid>
+				<description>A culture that punishes mistakes is one that never learns.</description>
+			</item>
+			<item>
+				<title>Trust Your Team by Default</title>
+				<link>https://www.pabloborowicz.com/trust-your-team-by-default/</link>
+				<pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
+				<guid>https://www.pabloborowicz.com/trust-your-team-by-default/</guid>
+				<description>Trust is the foundation of high-performing teams. If you can&amp;rsquo;t trust them, no amount of control will ever be enough.</description>
+			</item>
+	</channel>
 </rss>
