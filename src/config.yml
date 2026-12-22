@@ -25,7 +25,7 @@ params:
   author: "Pablo Borowicz"
   authorBio: "I'm Pablo Borowicz, a veteran engineering leader. I write about software development, leadership, and more."
   authoravatar: "/images/profile.jpg"
-  description: "Thoughts about software development, leadership, and more"
+  description: "Thoughts about leadership, software engineering, and more"
   githubName: "eternoendless"
   linkedinName: "pabloborowicz"
   hideHugoSupport: true
