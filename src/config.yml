@@ -1,5 +1,5 @@
 baseURL: "https://www.pabloborowicz.com"
-languageCode: "en-us"
+locale: "en-us"
 theme: "casper"
 title: "Pablo Borowicz"
 copyright: "&copy; since 2018 — All rights reserved"
